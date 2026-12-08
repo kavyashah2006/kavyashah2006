@@ -1,4 +1,4 @@
-[README (1).md](https://github.com/user-attachments/files/36043267/README.1.md)
+[README-fixed.md](https://github.com/user-attachments/files/36043468/README-fixed.md)
 # Kavya Shah
 
 Data Science student at Ca' Foscari University of Venice, Italy.
@@ -60,16 +60,11 @@ CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=t
 ## GitHub Statistics
 
 ![GitHub
-Stats](https://github-readme-stats.vercel.app/api?username=kavyashah2006&show_icons=true&theme=radical&hide_border=true)
+Stats](https://github-stats-extended.vercel.app/api?username=kavyashah2006&show_icons=true&theme=radical&hide_border=true)
 ![GitHub
 Streak](https://streak-stats.demolab.com?user=kavyashah2006&theme=radical&hide_border=true)
 ![Top
-Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kavyashah2006&layout=compact&theme=radical&hide_border=true)
-
-## GitHub Trophies
-
-![GitHub
-Trophies](https://github-profile-trophy.vercel.app/?username=kavyashah2006&theme=radical&no-frame=true&no-bg=true&margin-w=8)
+Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=kavyashah2006&layout=compact&theme=radical&hide_border=true)
 
 ------------------------------------------------------------------------
 
